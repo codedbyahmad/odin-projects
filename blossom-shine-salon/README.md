@@ -2,6 +2,10 @@
 
 A responsive salon landing page built with HTML and CSS. The page introduces salon services, shares a customer testimonial, and provides appointment links.
 
+## Live Demo
+
+[View the live website](https://codedbyahmad.github.io/landingPage/)
+
 ## Features
 
 - Responsive page layout
