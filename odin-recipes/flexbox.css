@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #29251f;
+    background: #f3eee5;
+    line-height: 1.6;
+}
+
+.index-page,
+.recipe-page {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 1040px);
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 56px);
+    background: #fffdf8;
+    border: 1px solid #e5d8c5;
+    box-shadow: 0 18px 45px rgba(72, 53, 30, 0.12);
+}
+
+.index-page {
+    min-height: calc(100vh - 64px);
+    justify-content: center;
+}
+
+h1,
+h2 {
+    color: #713d20;
+}
+
+h1 {
+    margin: 0 0 28px;
+    font-size: clamp(2.3rem, 6vw, 4.5rem);
+    line-height: 1;
+    text-align: center;
+    letter-spacing: 0.04em;
+}
+
+h2 {
+    margin: 34px 0 10px;
+    font-size: 1.6rem;
+    border-bottom: 2px solid #e7cda9;
+}
+
+.index-page ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    width: min(100%, 680px);
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.index-page li {
+    display: flex;
+    flex: 1 1 240px;
+}
+
+.index-page a,
+.home-link {
+    color: #fffdf8;
+    background: #a14f2d;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 180ms ease, background 180ms ease;
+}
+
+.index-page a {
+    flex: 1;
+    padding: 16px 20px;
+    text-align: center;
+}
+
+.index-page a:hover,
+.home-link:hover {
+    background: #713d20;
+    transform: translateY(-3px);
+}
+
+.home-link {
+    align-self: flex-start;
+    margin-bottom: 28px;
+    padding: 10px 18px;
+}
+
+.recipe-page h1 {
+    text-align: left;
+}
+
+.recipe-page > img {
+    flex: 1 1 320px;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 8px 20px rgba(72, 53, 30, 0.16);
+}
+
+.recipe-page {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.recipe-page h1,
+.recipe-page .home-link,
+.recipe-page p,
+.recipe-page h2,
+.recipe-page ul,
+.recipe-page ol {
+    flex-basis: 100%;
+}
+
+.recipe-page h1 {
+    margin-bottom: 0;
+}
+
+.recipe-page p {
+    margin: 10px 0 0;
+    font-size: 1.1rem;
+}
+
+.recipe-page ul,
+.recipe-page ol {
+    margin-top: 0;
+    padding-left: 24px;
+}
+
+.recipe-page li {
+    margin-bottom: 9px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .index-page,
+    .recipe-page {
+        min-height: calc(100vh - 24px);
+        padding: 24px 18px 32px;
+    }
+
+    .recipe-page > img {
+        height: 220px;
+    }
+}
